@@ -5,7 +5,7 @@ Mend your broken and ugly and stupid JSON structure, and you feel better :)
 
 
 ### Requirements
-- A working PC / laptop with Unix or Unix-like environment (fck windows)
+- A working PC / laptop with Unix or Unix-like environment
 - NodeJS version 8 or later
 - Relatively healthy and sane human brain
 
